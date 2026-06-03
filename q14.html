@@ -1,0 +1,27 @@
+<form onsubmit="return login()">
+    Email:
+    <input type="text" id="email"><br><br>
+
+    Password:
+    <input type="password" id="password"><br><br>
+
+    <input type="submit" value="Login">
+</form>
+
+<script>
+function login() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    let storedEmail = localStorage.getItem("email");
+    let storedPassword = localStorage.getItem("password");
+
+    if (email === storedEmail && password === storedPassword) {
+        alert("Login Successful");
+    } else {
+        alert("Invalid Credentials");
+    }
+
+    return false;
+}
+</script>

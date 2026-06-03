@@ -1,0 +1,12 @@
+<button id="showOrders">Show Total Orders</button>
+
+<p id="result"></p>
+
+<script>
+let totalOrders = 25;
+
+document.getElementById("showOrders").addEventListener("click", function() {
+    document.getElementById("result").innerHTML =
+        "Total Orders Placed: " + totalOrders;
+});
+</script>

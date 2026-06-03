@@ -1,0 +1,15 @@
+<ul id="orderList">
+    <li>Order Placed</li>
+</ul>
+
+<button onclick="addStatus()">Add Status</button>
+
+<script>
+function addStatus() {
+    let li = document.createElement("li");
+    li.textContent = "Order Delivered";
+
+    let ul = document.getElementById("orderList");
+    ul.appendChild(li);
+}
+</script>

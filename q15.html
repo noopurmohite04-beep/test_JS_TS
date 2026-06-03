@@ -1,0 +1,26 @@
+<h2>Daily Orders Counter</h2>
+
+<p id="count">0</p>
+
+<button onclick="increment()">Increment</button>
+<button onclick="decrement()">Decrement</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+let count = 0;
+
+function increment() {
+    count++;
+    document.getElementById("count").innerHTML = count;
+}
+
+function decrement() {
+    count--;
+    document.getElementById("count").innerHTML = count;
+}
+
+function reset() {
+    count = 0;
+    document.getElementById("count").innerHTML = count;
+}
+</script>

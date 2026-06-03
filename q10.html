@@ -1,0 +1,18 @@
+<input type="text" id="order" placeholder="Enter Order">
+<button onclick="storeOrder()">Store</button>
+<button onclick="getOrder()">Retrieve</button>
+
+<p id="result"></p>
+
+<script>
+function storeOrder() {
+    let order = document.getElementById("order").value;
+    localStorage.setItem("orderDetails", order);
+}
+
+function getOrder() {
+    let order = localStorage.getItem("orderDetails");
+    document.getElementById("result").innerHTML =
+        "Order Details: " + order;
+}
+</script>
